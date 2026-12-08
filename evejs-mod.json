@@ -5,18 +5,21 @@
     "name": "ZZKK"
   },
   "category": "玩法",
-  "changelog": "只适配的当前版本 支持超期泰坦",
+  "changelog": "修复 不放TJJ",
   "conflicts": [
-    "evejs-autolockfire"
+    "evejs-autolockfire",
+    "evejs-fighter-drone-fix",
+    "evejs-tie-qi-hu-hang",
+    "evejs-tie-qi-zhong-wu-shang-hai-xiu-fu"
   ],
   "delisted": false,
-  "description": "基于 Materal 的《舰船作业助手》0.1.4 适配 EveJS 261126.2 与客户端 3724492 的移植版：提供战斗、采集和打捞三种作业模式，协同自动锁定、装备与无人机，并按舰船保存操作策略。",
-  "displayName": "舰船作业助手 261126 适配版",
+  "description": "基于 Materal 的《舰船作业助手》0.1.4 移植到 EveJS 261126.2 / 客户端 3724492，并融合「舰载及重型无人机修复」1.3.0：舰载机落地自动放出、锁定目标后服务端自动施放 F1/F2/F3，敌人清空自动收回，收完再跃迁下一个异常点。战斗、采集、打捞三种作业模式，自动锁定、装备、无人机与舰载机协同。",
+  "displayName": "舰船作业助手 261126 融合版",
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/zhukai121/evejs-mod-ship-operations-assistant-261126/releases/download/v0.1.5/ship-operations-assistant-261126-0.1.5.zip"
+      "url": "https://github.com/zhukai121/evejs-mod-ship-operations-assistant-261126/releases/download/v0.1.7/ship-operations-assistant-261126-0.1.7.zip"
     }
   ],
   "evejsVersions": [
@@ -35,11 +38,11 @@
     "星系安等或势力信息缺失时，仍可拾取各地均无限制的物品。暂时无法判定的物品留在原货仓，牵引装置清空后才会收回。",
     "待机及战斗收尾补充原类型弹药。装甲归零时优先撤离。",
     "可开启自动刷异常：待机收尾完成后随机选择当前星系的六大势力战斗异常。“自动刷异常设置”面板支持 +0／+1／+2／+3 独立勾选、0～500 整数公里跃迁距离及“以原点堡垒为机动目标”，按舰船保存。+0 为普通，+1 隐秘，+2 被遗弃，+3 荒废；全部取消时不选择新异常。旧“变体”勾选迁移为四档全选，取消则迁移为仅 +0。堡垒选项默认关闭；开启后战斗环绕／保持距离优先以当前可见原点堡垒为目标，找不到时回退追敌，关闭时以敌人为目标。机动方式和距离沿用战斗设置，攻击选敌不变。",
-    "HUD 提供统一开关、模式、设置、赏金、计时，以及最低护盾、装甲、结构和电量。"
+    "新增「异常等级」筛选（2026-12-05）：自动刷异常设置里填最低/最高等级（0 = 不限，1～10），按异常名里的“难度N”只跳指定区间的异常（服务端 difficulty 字段是 1～5 的另一套编号，不作为筛选项）；与 +0～+3 档位叠加，两个都填 0 等于不限。"
   ],
   "history": [],
   "id": "ship-operations-assistant-261126",
-  "publishedAt": "2026-12-05",
+  "publishedAt": "2026-12-08",
   "readme": [
     "启用后重启游戏服务端，完全退出并重新启动客户端，在 HUD 打开“自动作业”。开启时扫描舰船能力；换船、重连或主动关闭后，需要重新开启。",
     "待机时手动跃迁保持助手激活，暂停旧待机收尾和自动选点，确认到达后恢复调度；其他手动航行退出助手；其他手动作业在非待机阶段接管。新舰船默认集中攻击、保持距离并开启自动距离调整。自动作业的开启状态不随登录恢复。",
@@ -48,8 +51,8 @@
   ],
   "repo": "https://github.com/zhukai121/evejs-mod-ship-operations-assistant-261126",
   "requiresRestart": true,
-  "sha256": "71833e5ca7d8742cb1382c6ebead522063e4ee34093e56f5377335e76ab2c284",
-  "sizeBytes": 587205,
+  "sha256": "efea254a619066a331d2621ddeb5b2d34cb58bd63ec387d120a77d07eaa0eb1e",
+  "sizeBytes": 613102,
   "tags": [],
-  "version": "0.1.5"
+  "version": "0.1.7"
 }

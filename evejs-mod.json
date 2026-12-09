@@ -42,7 +42,7 @@
   ],
   "history": [],
   "id": "ship-operations-assistant-261126",
-  "publishedAt": "2026-12-08",
+  "publishedAt": "2026-12-09",
   "readme": [
     "启用后重启游戏服务端，完全退出并重新启动客户端，在 HUD 打开“自动作业”。开启时扫描舰船能力；换船、重连或主动关闭后，需要重新开启。",
     "待机时手动跃迁保持助手激活，暂停旧待机收尾和自动选点，确认到达后恢复调度；其他手动航行退出助手；其他手动作业在非待机阶段接管。新舰船默认集中攻击、保持距离并开启自动距离调整。自动作业的开启状态不随登录恢复。",
@@ -51,8 +51,8 @@
   ],
   "repo": "https://github.com/zhukai121/evejs-mod-ship-operations-assistant-261126",
   "requiresRestart": true,
-  "sha256": "24c8e9b0c1063b579bd6bc85e7b0abd6e58ab9d7b507dbd248aab1cbd8e18ced",
-  "sizeBytes": 614155,
+  "sha256": "201eb84407c349d2be35ead47103808772edb7059b1f9394baa11767e1105ed2",
+  "sizeBytes": 616766,
   "tags": [],
   "version": "0.1.8"
 }
